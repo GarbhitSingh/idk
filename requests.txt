@@ -1,0 +1,4 @@
+This script combines a Telegram Bot with Playwright. It creates a complete "Remote Control" interface where you send your cookie to the bot, choose an action via buttons (Generate or Recover), and the bot performs that exact action on the target website in real-time.
+
+Prerequisites
+You need to install the Telegram library and the browser automation library
